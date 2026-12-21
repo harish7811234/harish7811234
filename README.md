@@ -1,16 +1,16 @@
-# Hi, I’m Harish Patil
+<img src="assets/harish.svg" width="100%" alt="Harish Patil · Applied AI and Data Analytics · MBA Business Analytics at SVNIT Surat">
 
-I’m pursuing an MBA in Business Analytics at SVNIT Surat after a BCA. I build tools that help people decide what to check next, from a claim on a résumé to a missed check-in on a care schedule.
+**Open to internships** · Applied AI and data analytics · Surat or remote across India
 
-**Open to applied AI and data analytics internships in Surat or remote across India.**
+I studied computer applications before joining the MBA programme at SVNIT Surat. I use Python and SQL to explore data and build tools that make the reasoning behind a decision easier to check.
 
 ## Selected projects
 
-| Project | What you can explore | Built with |
-| --- | --- | --- |
-| [HireFlow](https://github.com/harish7811234/hireflow#a-screening-example) | Follow a résumé claim through a scoring rubric, supporting quotations and interview questions. | Python, Gemini, Streamlit, Pydantic |
-| [SaathiCare](https://github.com/harish7811234/saathicare#two-minute-demo) | Switch between three roles and trace a missed dose through a simulated care timeline. | React, TypeScript, Recharts |
+<a href="https://github.com/harish7811234/hireflow#a-screening-example"><img src="assets/hireflow.svg" width="49%" alt="HireFlow screening rubric. Five criteria worth 35, 25, 20, 10 and 10 points."></a>
+<a href="https://github.com/harish7811234/saathicare#two-minute-demo"><img src="assets/saathicare.svg" width="49%" alt="SaathiCare demo schedule with two of four doses confirmed."></a>
 
-## How I work
+**[HireFlow ↗](https://github.com/harish7811234/hireflow#a-screening-example)** · Python, Gemini, Streamlit, Pydantic  
+Trace a résumé claim to a supporting quote and an interview question. Gemini proposes scores for each criterion, and [Python checks the total](https://github.com/harish7811234/hireflow/blob/main/hireflow/models/schemas.py).
 
-I use Python and SQL to explore data and test assumptions. For AI workflows, I separate model judgments from rules I can check in code. In HireFlow, for example, the model proposes component scores and [Python validates the total](https://github.com/harish7811234/hireflow/blob/main/hireflow/models/schemas.py).
+**[SaathiCare ↗](https://github.com/harish7811234/saathicare#two-minute-demo)** · React, TypeScript, Recharts  
+Switch between three care roles to see how a missed dose appears in the daily schedule, adherence chart and care timeline.
